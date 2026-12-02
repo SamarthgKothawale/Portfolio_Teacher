@@ -1,0 +1,509 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* .navbar{
+    display: flex;
+    justify-content: space-between;   
+    align-items:center ;
+    color:#53402D;
+    background-color:#f5efe4;
+    padding: 20px 50px;
+    width: 100%;
+    border: 1px solid wheat;
+    /* gap: 120px */
+    /* flex-direction: column; */
+    /* gap: 50rem; */
+    /* background: #faf9f7; */
+    /* margin: auto; */
+    /* margin: 0; */
+    /* gap: 40px; 
+} */
+.navbar p{
+    font-size: 29px;
+    font-weight: 800;
+}
+body{
+    background-color: #faf9f7;
+}
+main{
+    display: flex;
+    margin:6rem 0px 0 5rem;
+    padding: 20px 10px;
+    gap: 50px;
+    line-height: 1.4;
+}
+main .main_img{
+    display: flex;
+    justify-content:flex-start;
+    align-items: center;
+    /* margin: 80px 20px 0 0;
+    padding: 20px; */
+}
+.main_text{
+    /* font-family: Georgia, 'Times New Roman', Times, serif; */
+    /* font-family: sans-serif; */
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.main_text span{
+    font-size: 18px;
+    color:#c09559;
+}
+.main_text h1{
+    font-size: 50px;
+    color:#53402D;
+}
+.main_text p{
+    font-size: 18px;
+    max-width: 70%;
+    font-weight: 500;
+    line-height: 1.3;
+    color:#8A8075;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+footer{
+    margin-top: 10%;
+    background-color:#f5efe4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color:#8A8075;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 550;
+    border-top: 0.2px solid rgb(212, 212, 212);
+}
+
+/* @media (max-width:500px){
+
+    /* .navbar h1{
+        font-size:24px; 
+    } 
+    .navbar{
+        width: 100%;
+    }
+    main{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .main_text{
+        display: flex;
+        flex-direction: column;
+        align-items:stretch;
+    }
+}*/
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #53402D;
+  background-color: #f5efe4;
+  padding: 20px 50px;
+  width: 100%;
+  border: 1px solid wheat;
+  position: relative; /* Needed so the mobile dropdown anchors cleanly below */
+   /* top: 0;
+  z-index: 1000;  
+   background-color: rgba(245, 239, 228, 0.75);
+  backdrop-filter: blur(12px);
+-webkit-backdrop-filter: blur(12px);  */
+}
+
+/* Desktop Links */
+/* .nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+} */
+
+.nav-links a {
+   text-decoration: none;
+  color: #53402D;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: #c09559;
+  height: 20px;
+  width: 50px;
+  background-color: #53402D;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Hide Hamburger on Desktop */
+/* .hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+} */
+ /* Show Hamburger on Mobile */
+    .hamburger {
+         font-size: 28px;
+        cursor: pointer;
+        display: block;
+    }
+  /* Hide Links by Default on Mobile */
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 100%; /* Drops down right below the navbar */
+        left: 0;
+        width: 100%;
+        background-color: #f5efe4;
+        padding: 20px 0;
+        gap: 18px;
+        text-align: center;
+        border-bottom: 1px solid wheat;
+        z-index: 1000;
+    }
+
+  /* Show Links When Active Class is Toggled */
+    .nav-links.active {
+        display: flex;
+    }
+
+/* Mobile Responsive Menu */
+@media (max-width: 768px) {
+    .navbar{
+        padding: 15px 20px; /* Smaller side padding for mobile */
+        flex-wrap:nowrap; 
+    }
+   
+    .navbar p{
+        font-size: 24px;
+    }
+    main {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin: 40px 20px;
+        padding: 10px;
+        gap: 40px;
+    }
+    .main_img img {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        border-radius: 50%;
+    }
+    .main_text {
+        text-align: center;
+    }
+    .main_text h1 {
+        font-size: 38px;
+    }
+    .main_text p {
+        text-align: center;
+        font-size: 17px;
+        max-width: 100%;
+    }
+}
+
+/* intro page */
+/* .intro{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 20px;
+    margin-top: 29px;
+}
+.intro header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    border-bottom: 2px solid #c09559;
+}
+.intro header h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 40px;
+    color: #53402D;
+    font-weight: 800;
+}
+.intro header span{
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: 450;
+    color:#8A8075;
+}
+.intro  .intro_text{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 18px;
+    font-family: sans-serif;
+    color: #8A8075;
+    line-height: 1.6;
+    width: 50%;
+    margin-top: 30px;
+}
+.intro_content{
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    color: #8A8075;
+    margin-left: 370px;
+    margin-top: 30px;
+    line-height: 1.4;
+}
+.intro_content h4{
+    font-size: 24px;
+    color:#53402D;
+}
+.intro_content ul li{
+    font-size: 20px;
+    font-weight: 450;
+}
+.intro_content h3{
+    border-top: 1px solid #c09559;
+    font-size: 24px;
+    color: #53402D;
+    margin-top: 30px;
+    width: 70%;
+    padding-top: 10px;
+}
+.intro_deve{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 18px;
+    font-family: sans-serif;
+    color: #8A8075;
+    line-height: 1.6;
+    width: 70%;
+    padding-bottom:20px ;
+    border-bottom: 1px solid #c09559;
+}
+.intro_def{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+     font-size: 18px;
+    font-family: sans-serif;
+    color: #8A8075;
+    line-height: 1.6;
+    width: 70%;
+    padding-left: 10px;
+    border-left: 5px solid #c09559;
+} */
+
+/* Global reset so padding doesn't cause horizontal scrolling */
+* {
+    box-sizing: border-box;
+}
+
+/* Intro Section */
+.intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    margin-top: 29px;
+}
+
+.intro header {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    padding-bottom: 12px; /* Space between text and shortened border */
+}
+
+/* Shortened bottom border for header */
+.intro header::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 180px; /* Adjust this value to make the line longer or shorter */
+    border-bottom: 2px solid #c09559;
+}
+
+.intro header h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: clamp(28px, 5vw, 40px); /* Smoothly scales from 28px on mobile to 40px on desktop */
+    color: #53402D;
+    font-weight: 800;
+}
+
+.intro header span {
+    font-family: sans-serif;
+    font-size: 16px;
+    font-weight: 450;
+    color: #8A8075;
+}
+
+/* Shared container alignment instead of hardcoded margin-left */
+.intro .intro_text,
+.intro_content {
+    width: 100%;
+    max-width: 760px; /* Matches your desktop reading width */
+    margin: 30px auto 0 auto;
+    padding: 0 20px; /* Prevents text from touching screen edges on mobile */
+    font-family: sans-serif;
+    color: #8A8075;
+    line-height: 1.6;
+}
+
+.intro .intro_text {
+    font-size: 18px;
+}
+
+.intro_content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.4;
+}
+
+.intro_content h4 {
+    font-size: 24px;
+    color: #53402D;
+}
+
+.intro_content ul {
+    padding-left: 20px; /* Ensures bullets stay inside mobile padding */
+}
+
+.intro_content ul li {
+    font-size: 20px;
+    font-weight: 450;
+    margin-bottom: 8px;
+}
+
+.intro_content h3 {
+    border-top: 1px solid #c09559;
+    font-size: 24px;
+    color: #53402D;
+    margin-top: 30px;
+    width: 100%;
+    padding-top: 10px;
+}
+
+.intro_deve {
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+    line-height: 1.6;
+    width: 100%;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #c09559;
+}
+
+.intro_def {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+    line-height: 1.6;
+    width: 100%;
+    padding-left: 15px;
+    border-left: 5px solid #c09559;
+}
+
+/* Mobile & Tablet Adjustments */
+@media (max-width: 768px) {
+    .intro {
+        margin-top: 15px;
+        padding: 15px;
+    }
+    .intro .intro_text,
+    .intro_deve,
+    .intro_def {
+        font-size: 16px;
+    }
+    .intro_content h4,
+    .intro_content h3 {
+        font-size: 20px;
+    }
+    .intro_content ul li {
+        font-size: 17px;
+    }
+    .intro header::after {
+        width: 120px; /* Slightly shorter line on smaller screens */
+    }
+}
+
+/* Tools page */
+@media  (max-width: 768px){
+    .tools_content img{
+           margin-top: 15px;
+        padding: 15px;
+        width:100%;
+    }
+}
+/* portfolio page */
+.portfolio_content img{
+    margin-top: 10px;
+    outline: none;
+    border: 1px solid #faf9f7;
+}
+
+/* Academic Page */
+/* .academic{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px 20px;
+    margin: 20px;
+}
+.academic h2{
+    font-size: 40px;
+    color: #53402D;
+    border-bottom: 2px solid #c09559;
+    margin-bottom: 40px;
+}
+.academic p{
+    font-size: 24px;
+    margin: 30px 0 10px 0 ;
+}
+.academic img{
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.Theory{
+    margin-top: 20px;
+} */
+/* Shared Responsive Image Layout for All Portfolio Pages */
+.page-gallery {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.page-gallery img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+  /* box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); */
+}
+
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+  .page-gallery {
+    margin: 20px auto;
+    gap: 16px;
+    padding: 0 15px;
+  }
+}
+
